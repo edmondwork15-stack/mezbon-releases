@@ -1,43 +1,43 @@
 {
     "windows":  {
-                    "versiya":  "1.0.17",
+                    "versiya":  "1.0.18",
                     "sana":  "2026-12-04",
-                    "url":  "https://github.com/edmondwork15-stack/mezbon-releases/releases/download/v1.0.17/MEZBON_POS_Setup_1.0.17.exe",
-                    "sha256":  "8add9bc1ddb9633fab370bcef3acbbf388f7b100e00e9a37918e4962ee590143",
-                    "hajm":  73994217,
+                    "url":  "https://github.com/edmondwork15-stack/mezbon-releases/releases/download/v1.0.18/MEZBON_POS_Setup_1.0.18.exe",
+                    "sha256":  "c245cc885afadae3d0c999d3ae25d826e0e5aece39c340c5490630f56f30045e",
+                    "hajm":  74048631,
                     "majburiy_min":  "0.0.0",
                     "ozgarishlar":  [
                                         {
                                             "tur":  "yangi",
-                                            "matn":  "Smena ochilmasa buyurtma olinmaydi"
+                                            "matn":  "Salatchi roli, ofitsiantga stol ko\u0027rish tanlovi"
                                         },
                                         {
                                             "tur":  "yangi",
-                                            "matn":  "Buyurtmani to\u0027liq bekor qilish faqat admin yoki egasida"
-                                        },
-                                        {
-                                            "tur":  "yangi",
-                                            "matn":  "Chekda karta raqami o\u0027lchami va QR alohida sozlanadi"
-                                        },
-                                        {
-                                            "tur":  "yangi",
-                                            "matn":  "QR menyu moduli"
+                                            "matn":  "Sarlavhada 3D bildirishnoma va qo\u0027ng\u0027iroq"
                                         },
                                         {
                                             "tur":  "yaxshilandi",
-                                            "matn":  "Yo\u0027l cheki endi o\u0027zi avtomatik chiqmaydi"
+                                            "matn":  "Kassa xabarlari sarlavhada chiqadi"
+                                        },
+                                        {
+                                            "tur":  "yaxshilandi",
+                                            "matn":  "Sana bloki chapga o\u0027tkazildi"
+                                        },
+                                        {
+                                            "tur":  "yaxshilandi",
+                                            "matn":  "Menyu va stol ochish tezlashtirildi"
                                         },
                                         {
                                             "tur":  "tuzatildi",
-                                            "matn":  "58 mm chekda telefon va stol qatori tuzatildi"
-                                        },
-                                        {
-                                            "tur":  "tuzatildi",
-                                            "matn":  "Bluetooth printerda dastur qotishi tuzatildi"
+                                            "matn":  "Ochiq buyurtma paneli telefondagi buyurtmadan yangilanadi"
                                         }
                                     ]
                 },
     "tarix":  [
+                  {
+                      "versiya":  "1.0.18",
+                      "sana":  "2026-12-04"
+                  },
                   {
                       "versiya":  "1.0.17",
                       "sana":  "2026-12-04"
@@ -92,11 +92,11 @@
                   }
               ],
     "android":  {
-                    "versiya":  "1.0.17",
-                    "kod":  24,
+                    "versiya":  "1.0.18",
+                    "kod":  26,
                     "sana":  "2026-12-04",
-                    "url":  "https://github.com/edmondwork15-stack/mezbon-releases/releases/download/v1.0.17/MEZBON_Ofitsiant_1.0.17.apk",
-                    "sha256":  "7d3c1de87e66091da6dc7208126b88146cdd176c692960e6bac556b8ed8db940",
-                    "hajm":  95573301
+                    "url":  "https://github.com/edmondwork15-stack/mezbon-releases/releases/download/v1.0.18/MEZBON_Ofitsiant_1.0.18.apk",
+                    "sha256":  "aa19a6076cf174c39b215e1515c54485b00d3588c6199373764afe5566369ce1",
+                    "hajm":  95819401
                 }
 }
