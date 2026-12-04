@@ -1,23 +1,47 @@
 {
     "windows":  {
-                    "versiya":  "1.0.16",
-                    "sana":  "2026-11-23",
-                    "url":  "https://github.com/edmondwork15-stack/mezbon-releases/releases/download/v1.0.16/MEZBON_POS_Setup_1.0.16.exe",
-                    "sha256":  "bdb0e73719a9f675bbca31822dd43cbd85f592c64e17dc0689db7abcf70f5965",
-                    "hajm":  50178849,
+                    "versiya":  "1.0.17",
+                    "sana":  "2026-12-04",
+                    "url":  "https://github.com/edmondwork15-stack/mezbon-releases/releases/download/v1.0.17/MEZBON_POS_Setup_1.0.17.exe",
+                    "sha256":  "8add9bc1ddb9633fab370bcef3acbbf388f7b100e00e9a37918e4962ee590143",
+                    "hajm":  73994217,
                     "majburiy_min":  "0.0.0",
                     "ozgarishlar":  [
                                         {
-                                            "tur":  "tuzatildi",
-                                            "matn":  "Printer ulanmagan yoki o\u0027chiq bo\u0027lsa dastur qotmaydi"
+                                            "tur":  "yangi",
+                                            "matn":  "Smena ochilmasa buyurtma olinmaydi"
+                                        },
+                                        {
+                                            "tur":  "yangi",
+                                            "matn":  "Buyurtmani to\u0027liq bekor qilish faqat admin yoki egasida"
+                                        },
+                                        {
+                                            "tur":  "yangi",
+                                            "matn":  "Chekda karta raqami o\u0027lchami va QR alohida sozlanadi"
+                                        },
+                                        {
+                                            "tur":  "yangi",
+                                            "matn":  "QR menyu moduli"
+                                        },
+                                        {
+                                            "tur":  "yaxshilandi",
+                                            "matn":  "Yo\u0027l cheki endi o\u0027zi avtomatik chiqmaydi"
                                         },
                                         {
                                             "tur":  "tuzatildi",
-                                            "matn":  "Printer xatosi tushunarli o\u0027zbekcha matnda chiqadi"
+                                            "matn":  "58 mm chekda telefon va stol qatori tuzatildi"
+                                        },
+                                        {
+                                            "tur":  "tuzatildi",
+                                            "matn":  "Bluetooth printerda dastur qotishi tuzatildi"
                                         }
                                     ]
                 },
     "tarix":  [
+                  {
+                      "versiya":  "1.0.17",
+                      "sana":  "2026-12-04"
+                  },
                   {
                       "versiya":  "1.0.16",
                       "sana":  "2026-11-23"
@@ -68,11 +92,11 @@
                   }
               ],
     "android":  {
-                    "versiya":  "1.0.16",
-                    "kod":  23,
-                    "sana":  "2026-11-23",
-                    "url":  "https://github.com/edmondwork15-stack/mezbon-releases/releases/download/v1.0.16/MEZBON_Ofitsiant_1.0.16.apk",
-                    "sha256":  "374c6d066f76970e35edfcd483522f961b204b7abc6392380bbcb432f82f0b0e",
-                    "hajm":  95442157
+                    "versiya":  "1.0.17",
+                    "kod":  24,
+                    "sana":  "2026-12-04",
+                    "url":  "https://github.com/edmondwork15-stack/mezbon-releases/releases/download/v1.0.17/MEZBON_Ofitsiant_1.0.17.apk",
+                    "sha256":  "7d3c1de87e66091da6dc7208126b88146cdd176c692960e6bac556b8ed8db940",
+                    "hajm":  95573301
                 }
 }
